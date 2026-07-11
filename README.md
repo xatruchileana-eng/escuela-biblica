@@ -5,7 +5,7 @@ Repositorio de práctica para aprender el flujo de trabajo con Git, GitHub y Pul
 ## Sobre este proyecto
 
 Este espacio se usa para organizar notas y recursos de la escuela bíblica, y sirve
-tambien como proyecto de aprendizaje para el flujo de contribución con Pull Requests.
+también como proyecto de aprendizaje para el flujo de contribución con Pull Requests.
 
 ## Cómo contribuir
 
